@@ -371,7 +371,7 @@ jupyter
 
 ## 👨‍💻 Author
 
-**[Your Name]**
+**Amar**
 
 Data Analytics | Machine Learning | Python | SQL | Power BI
 
